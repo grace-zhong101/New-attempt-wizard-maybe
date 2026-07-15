@@ -1,0 +1,36 @@
+:root {
+    /*colorssssss*/
+    --bg-dark: #120f1f;
+    --bg-mid: #2f334b;
+    --accent: #accce5;
+    --mana: #f3bce0;
+    --hp: #69eb92;
+    --lvl: #f6ed8c;
+    --textoo: #f6f1f1;
+
+    /*visual*/
+    --panel-radius: 12px;
+    --panel-gap: 18px;
+}
+
+/*big bad*/
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 26px;
+
+    background:
+        radial-gradient(
+            ellipse at top,
+            var(--bg-mid),
+            var(--bg-dark) 75%
+        );
+}
+
